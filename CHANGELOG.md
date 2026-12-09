@@ -6,7 +6,13 @@ All notable changes to this project are recorded here. The format follows
 
 ## Unreleased
 
-Nothing yet.
+### Added
+
+- `SKILL.md`: an agent-facing guide to the tool surface, whose read-selection
+  table states when `file_read_many` is the cheap call (several small files, one
+  shared range, read once) and when it is not (a large document goes through a
+  heading search and a ranged read, because batching saves round trips and
+  cannot save context).
 
 ## 0.1.9 — 2026-11-09
 
